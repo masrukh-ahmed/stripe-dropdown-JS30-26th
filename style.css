@@ -63,6 +63,7 @@ nav ul {
   justify-content: center;
 }
 
+/* had forgotten this selector so recalled it here  */
 .cool > li {
   position: relative;
   display: flex;
@@ -129,6 +130,8 @@ nav ul {
 .bio img {
   float: left;
   margin-right: 20px;
+  height: 120px;
+  border-radius: 10px;
 }
 
 .courses {
